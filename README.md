@@ -420,6 +420,15 @@
 | 02  | Extraction d'ADNs | DNS Tunneling · Base32 | [EN](404CTF/2026/Forensics/ExtractionD'ADNs/writeup-en.md) · [IT](404CTF/2026/Forensics/ExtractionD'ADNs/writeup-it.md) |
 | 03  | Curieux SMS | SQLite Database Analysis · Android | [EN](404CTF/2026/Forensics/CurieuxSMS/writeup-en.md) · [IT](404CTF/2026/Forensics/CurieuxSMS/writeup-it.md) |
 </details>
+
+<details>
+<summary><b>Quantum Computing</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Le nouveau de Broglie !? | Qiskit Circuit Manipulation | [EN](404CTF/2026/Quantique/LeNouveauDeBroglie/writeup-en.md) · [IT](404CTF/2026/Quantique/LeNouveauDeBroglie/writeup-it.md) |
+
+</details>
 </details>
 
 ---
