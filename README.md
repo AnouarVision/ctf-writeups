@@ -403,6 +403,7 @@
 |-----|-------------|---------------------------------|--------|
 | 01  | Chaud Devant | GeoInt · Reverse Image Search · Subject Identification  | [EN](404CTF/2026/OSINT/ChaudDevant/writeup-en.md) · [IT](404CTF/2026/OSINT/ChaudDevant/writeup-it.md) |
 | 02  | Monsieur C : Découverte | Social Media | [EN](404CTF/2026/OSINT/MonsieurCDecouverte/writeup-en.md) · [IT](404CTF/2026/OSINT/MonsieurCDecouverte/writeup-it.md) |
+| 03  | Doctor Es Langues | EXIF · Wayback Machine | [EN](404CTF/2026/OSINT/DoctorEsLangues/writeup-en.md) · [IT](404CTF/2026/OSINT/DoctorEsLangues/writeup-it.md) |
 | 04  | Canular savant (1/3) | GeoInt · Web Research | [EN](404CTF/2026/OSINT/CanularSavant1/writeup-en.md) · [IT](404CTF/2026/OSINT/CanularSavant1/writeup-it.md) |
 | 05  | C'était caché | Git Forensics · Web Research | [EN](404CTF/2026/OSINT/C'EtaitCache/writeup-en.md) · [IT](404CTF/2026/OSINT/C'EtaitCache/writeup-it.md) |
 | 06  | Metro OSINT Dodo | Web Research | [EN](404CTF/2026/OSINT/MetroOSINTDodo/writeup-en.md) · [IT](404CTF/2026/OSINT/MetroOSINTDodo/writeup-it.md) |
