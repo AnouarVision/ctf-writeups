@@ -433,6 +433,108 @@
 </details>
 </details>
 
+### StarHackademinINT
+
+<details>
+<summary><b>2026</b></summary>
+
+<details>
+<summary><b>Essential</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Vous N'avez Pas Les Bases | Linux basics / environment understanding | [EN](StarHackademinINT/2026/Essential/VousNavezPasLesBasesProject/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/VousNavezPasLesBasesProject/writeup-it.md) |
+| 02  | Baby Shark | CLI / file manipulation basics | [EN](StarHackademinINT/2026/Essential/BabyShark/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/BabyShark/writeup-it.md) |
+| 03  | Linux Hackademy : SSH | SSH access / system basics | [EN](StarHackademinINT/2026/Essential/LinuxHackademySSH/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/LinuxHackademySSH/writeup-it.md) |
+| 04  | Apprivoiser le Renard | Linux / shell / path trick | [EN](StarHackademinINT/2026/Essential/ApprivoiserLeRenard/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/ApprivoiserLeRenard/writeup-it.md) |
+| 05  | Linux Hackademy : Fichier Caché | Hidden files / Linux basics | [EN](StarHackademinINT/2026/Essential/LinuxHackademyFichierCache/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/LinuxHackademyFichierCache/writeup-it.md) |
+| 06  | Linux Hackademy : Manual | `man` pages / command discovery | [EN](StarHackademinINT/2026/Essential/LinuxHackademyManual/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/LinuxHackademyManual/writeup-it.md) |
+| 07  | Linux Hackademy : Find | `find` command / file search | [EN](StarHackademinINT/2026/Essential/LinuxHackademyFind/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/LinuxHackademyFind/writeup-it.md) |
+| 08  | Linux Hackademy : Sudo | Privilege escalation / sudo | [EN](StarHackademinINT/2026/Essential/LinuxHackademySudo/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/LinuxHackademySudo/writeup-it.md) |
+| 09  | Net Le Cat | Network / file transfer basics | [EN](StarHackademinINT/2026/Essential/NetLeCat/writeup-en.md) · [IT](StarHackademinINT/2026/Essential/NetLeCat/writeup-it.md) |
+
+</details>
+
+<details>
+<summary><b>Misc</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Stegartifice 1/3 | Steganography / image analysis | [EN](StarHackademinINT/2026/Misc/Stegartifice1/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/Stegartifice1/writeup-it.md) |
+| 02  | Fichier Cassé | Corrupted DOCX / ZIP archive inspection | [EN](StarHackademinINT/2026/Misc/FichierCasse/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/FichierCasse/writeup-it.md) |
+| 03  | Let me out | Escape / puzzle / constrained environment | [EN](StarHackademinINT/2026/Misc/LetMeOut/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/LetMeOut/writeup-it.md) |
+| 04  | Zumba;Cafew | Misc / obfuscation / decoding | [EN](StarHackademinINT/2026/Misc/ZumbaCafew/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/ZumbaCafew/writeup-it.md) |
+| 05  | Mais elle fuit(e) les caméras | Forensics / CCTV / visual analysis | [EN](StarHackademinINT/2026/Misc/MaisElleFuiteLesCameras/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/MaisElleFuiteLesCameras/writeup-it.md) |
+| 06  | Stegartifice 2/3 | Steganography / image analysis | [EN](StarHackademinINT/2026/Misc/Stegartifice2/writeup-en.md) · [IT](StarHackademinINT/2026/Misc/Stegartifice2/writeup-it.md) |
+
+</details>
+
+<details>
+<summary><b>Crypto</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Une invitation mystère | Crypto / hidden message / metadata | [EN](StarHackademinINT/2026/Crypto/UneInvitationMystere/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/UneInvitationMystere/writeup-it.md) |
+| 02  | Déguisement Raffiné | Crypto / pattern recognition and decoding | [EN](StarHackademinINT/2026/Crypto/DeguisementRaffine/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/DeguisementRaffine/writeup-it.md) |
+| 03  | Lettre interceptée | Ciphertext analysis / classic crypto | [EN](StarHackademinINT/2026/Crypto/LettreInterceptée/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/LettreInterceptée/writeup-it.md) |
+| 04  | RSQuoi | RSA / modular arithmetic | [EN](StarHackademinINT/2026/Crypto/RSQuoi/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/RSQuoi/writeup-it.md) |
+| 05  | Un modulo bien déguisé | Modular arithmetic / crypto disguise | [EN](StarHackademinINT/2026/Crypto/UnModuloBienDéguisé/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/UnModuloBienDéguisé/writeup-it.md) |
+| 06  | Fêter, CBC sa garde | CBC / block mode exploitation | [EN](StarHackademinINT/2026/Crypto/FeterCBCSaGarde/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/FeterCBCSaGarde/writeup-it.md) |
+| 06  | SéCuivrisé | Crypto / custom encoding / transformation | [EN](StarHackademinINT/2026/Crypto/SeCuivrise/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/SeCuivrise/writeup-it.md) |
+| 07  | Too Big and Too Small | RSA / multi-prime / partial key recovery | [EN](StarHackademinINT/2026/Crypto/TooBigAndTooSmall/writeup-en.md) · [IT](StarHackademinINT/2026/Crypto/TooBigAndTooSmall/writeup-it.md) |
+
+</details>
+
+<details>
+<summary><b>Binary</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Le Jeu du Marteau 1 | Binary exploitation / local challenge | [EN]() · [IT]() |
+| 02  | Le Jeu du Marteau 2 | Binary exploitation / local challenge | [EN]() · [IT]() |
+
+</details>
+
+<details>
+<summary><b>OSINT</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Who's that Pokémon | OSINT / image recognition | [EN](StarHackademinINT/2026/Osint/WhosThatPokemon/writeup-en.md) · [IT](StarHackademinINT/2026/Osint/WhosThatPokemon/writeup-it.md) |
+| 02  | La fête est pas finie | OSINT / contextual clues | [EN](StarHackademinINT/2026/Osint/LaFeteEstPasFinie/writeup-en.md) · [IT](StarHackademinINT/2026/Osint/LaFeteEstPasFinie/writeup-it.md) |
+| 03  | Un invité mystère | OSINT / investigation | [EN](StarHackademinINT/2026/Osint/UnInviteMystere/writeup-en.md) · [IT](StarHackademinINT/2026/Osint/UnInviteMystere/writeup-it.md) |
+| 04  | Where's that Pokémon ? | OSINT / image recognition | [EN](StarHackademinINT/2026/Osint/WheresThatPokémon/writeup-en.md) · [IT](StarHackademinINT/2026/Osint/WheresThatPokémon/writeup-it.md) |
+| 05  | Histogit | OSINT / GitHub commit history | [EN](StarHackademinINT/2026/Osint/Histogit/writeup-en.md) · [IT](StarHackademinINT/2026/Osint/Histogit/writeup-it.md) |
+| 06  | Hackadeski | OSINT / web research | [EN]() · [IT]() |
+
+</details>
+
+<details>
+<summary><b>Reverse</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Dans la foule | Reverse engineering / filtering / recognizer | [EN](StarHackademinINT/2026/Reverse/DansLaFoule/writeup-en.md) · [IT](StarHackademinINT/2026/Reverse/DansLaFoule/writeup-it.md) |
+| 02  | Crackme Easy | Reverse engineering / beginner crackme | [EN](StarHackademinINT/2026/Reverse/CrackmeEasy/writeup-en.md) · [IT](StarHackademinINT/2026/Reverse/CrackmeEasy/writeup-it.md) |
+| 03  | Based Crackme | Reverse engineering / crackme | [EN](StarHackademinINT/2026/Reverse/BasedCrackme/writeup-en.md) · [IT](StarHackademinINT/2026/Reverse/BasedCrackme/writeup-it.md) |
+| 04  | Crackme Medium | Reverse engineering / medium crackme | [EN](StarHackademinINT/2026/Reverse/CrackmeMedium/writeup-en.md) · [IT](StarHackademinINT/2026/Reverse/CrackmeMedium/writeup-it.md) |
+
+</details>
+
+<details>
+<summary><b>Web</b></summary>
+
+| #  | Challenge   | Technique / Note                | Writeup |
+|-----|-------------|---------------------------------|--------|
+| 01  | Web 101 | Web basics / small app exploitation | [EN](StarHackademinINT/2026/Web/Web101/writeup-en.md) · [IT](StarHackademinINT/2026/Web/Web101/writeup-it.md) |
+| 02  | Flappy Ozgur | Web / client-side challenge | [EN](StarHackademinINT/2026/Web/FlappyOzgur/writeup-en.md) · [IT](StarHackademinINT/2026/Web/FlappyOzgur/writeup-it.md) |
+| 03  | Boutique Suspecte 1/2 | Web / app review / auth bypass | [EN](StarHackademinINT/2026/Web/BoutiqueSuspecte1/writeup-en.md) · [IT](StarHackademinINT/2026/Web/BoutiqueSuspecte1/writeup-it.md) |
+| 04  | Pas Croisable | DOM XSS / cookie theft via admin message | [EN](StarHackademinINT/2026/Web/PasCroisable/writeup-en.md) · [IT](StarHackademinINT/2026/Web/PasCroisable/writeup-it.md) |
+
+</details>
+
+</details>
+
 ---
 ## Repository Structure
 
