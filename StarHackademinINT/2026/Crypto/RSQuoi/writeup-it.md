@@ -1,0 +1,146 @@
+# RSQuoi
+
+**Competizione:** StarHackademINT 2026 <br>
+**Categoria:** Crypto
+
+<img src="challenge.png">
+
+---
+
+## Soluzione
+
+Ci viene fornito un file python:
+
+```py
+from Crypto.Util.number import long_to_bytes, bytes_to_long, getStrongPrime
+from Crypto.Util.Padding import pad
+from sympy import nextprime
+
+flag = b"?????????????"
+
+p = getStrongPrime(1024)
+q = nextprime(p)
+
+N = p * q
+e = 65537
+encrypted_flag = pow(bytes_to_long(flag), e, N)
+
+with open("data.txt", "w") as f:
+    f.write(f"{N = }\n{e = }\n{encrypted_flag = }\n")
+```
+
+e un file txt di output con la flag cifrata:
+
+```
+N = 16493066668887344924182972143117962414415526172404377170834184428619960594602887039624724759291667479389638193123950385526526182350706441354827387406408051613876732098572009997696061871235100303083411526740151672561571092417476412809932732980301962496145456699275355808658578545554960499442215173245439375421201862058583840207777351320614129093390951516146104511999755581862603241739904408826127405801051135839790133915310343891671015409597584174753809615636677579399207237263054352339179910095230792568105869013469437942871815278114568270116013910834650404386812368156995280481326091709176923189179109740700461957731
+e = 65537
+flag = 8737817052588122562437845007551645229103609524862376990803713902401517993876227106881980774947196408013876255469950925977894489912469522584845039380883382938287366214233431524121581825421891064377343749964421917522000676346359303480096555364109437347731064565706237361233854958207021068452494859918545131439853898733764092788835180256166915012235537138464474627426555936530067036196707558065092637829966259977907484721394901215952069471911996609690554144948100956181936906114151207644385392402032312076800232544080696810211198349265250012161813483320816681405215546972295685666354625715786668927941943459051034380367
+```
+
+La domanda principale è quindi: **qual è la vulnerabilità?**
+
+Una prima cosa che si può osservare è il modo in cui vengono generati i due numeri primi:
+
+```py
+p = getStrongPrime(1024)
+q = nextprime(p)
+```
+
+`p` viene generato correttamente come primo di 1024 bit. Il problema è invece `q`, anziché generare un secondo primo indipendente, viene scelto come **il primo numero primo successivo a p**.
+
+Di conseguenza, `p` e `q` sono estremamente vicini.
+
+Per verificare questa ipotesi, ho modificato il codice aggiungendo alcuni print:
+
+```py
+from Crypto.Util.number import long_to_bytes, bytes_to_long, getStrongPrime
+from Crypto.Util.Padding import pad
+from sympy import nextprime
+
+flag = b"?????????????"
+
+p = getStrongPrime(1024)
+q = nextprime(p)
+
+print(f"p = {p}")
+print(f"q = {q}")
+print(f"|p - q| = {abs(p - q)}")
+
+N = p * q
+e = 65537
+encrypted_flag = pow(bytes_to_long(flag), e, N)
+
+with open("data.txt", "w") as f:
+    f.write(f"{N = }\n{e = }\n{encrypted_flag = }\n")
+```
+
+Eseguendo il programma si può osservare direttamente la distanza tra i due fattori:
+
+<img src="vuln.png">
+
+Eccoci, `p` e `q` sono molto vicini.
+
+Questo rappresenta un problema per RSA perché la fattorizzazione di `N = p · q` diventa molto più semplice quando i due fattori primi sono vicini.
+
+Consiglio per approfondire il problema della selezione impropria dei numeri primi di consultare questo paper:
+https://arxiv.org/html/2512.22720v1.
+
+In particolare, ci interessa il principio mostrato nella challenge:
+
+<img src="fermat.png">
+
+Quando i due fattori di `N` sono sufficientemente vicini, il modulo può essere fattorizzato rapidamente utilizzando la **fattorizzazione di Fermat**.
+
+In una corretta generazione RSA, i due primi dovrebbero essere scelti in **modo indipendente**, senza essere influenzato dall'altro:
+
+```py
+p = getStrongPrime(1024)
+q = getStrongPrime(1024)
+```
+
+Diventa semplice recuperare i due fattori partendo dalla radice quadrata di `N`:
+
+```py
+import gmpy2
+from Crypto.Util.number import long_to_bytes
+
+N = 16493066668887344924182972143117962414415526172404377170834184428619960594602887039624724759291667479389638193123950385526526182350706441354827387406408051613876732098572009997696061871235100303083411526740151672561571092417476412809932732980301962496145456699275355808658578545554960499442215173245439375421201862058583840207777351320614129093390951516146104511999755581862603241739904408826127405801051135839790133915310343891671015409597584174753809615636677579399207237263054352339179910095230792568105869013469437942871815278114568270116013910834650404386812368156995280481326091709176923189179109740700461957731
+e = 65537
+encrypted_flag = 8737817052588122562437845007551645229103609524862376990803713902401517993876227106881980774947196408013876255469950925977894489912469522584845039380883382938287366214233431524121581825421891064377343749964421917522000676346359303480096555364109437347731064565706237361233854958207021068452494859918545131439853898733764092788835180256166915012235537138464474627426555936530067036196707558065092637829966259977907484721394901215952069471911996609690554144948100956181936906114151207644385392402032312076800232544080696810211198349265250012161813483320816681405215546972295685666354625715786668927941943459051034380367
+
+root = gmpy2.isqrt(N)
+
+p = gmpy2.prev_prime(root)
+q = gmpy2.next_prime(root)
+
+phi = (p - 1) * (q - 1)
+d = gmpy2.invert(e, phi)
+flag = pow(encrypted_flag, int(d), N)
+
+print(long_to_bytes(int(flag)))
+```
+
+Una volta ottenuti `p` e `q`, si calcola `phi`:
+
+$$
+\varphi(N)=(p-1)(q-1)
+$$
+
+e successivamente la chiave privata:
+
+$$
+d=e^{-1}\pmod{\varphi(N)}
+$$
+
+Infine, `d` per decifrare `encrypted_flag`.
+
+Voilà, abbiamo la flag:
+
+<img src="flag.png">
+
+---
+
+## Flag
+```
+Star{RSF3ur_!}
+```
